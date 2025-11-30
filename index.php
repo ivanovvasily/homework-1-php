@@ -1,5 +1,5 @@
 <?php
-echo "Файл: " . __FILE__ . " Строка: " . __LINE__;
+echo "Файл: " . __FILE__ . " Строка: " . __LINE__ . "\n";
 ?>
 
 <?php
@@ -8,14 +8,14 @@ $myVariable = <<<MY_ID
 Это вторая строка.
 MY_ID;
 
-echo $myVariable
+echo $myVariable . "\n"
 ?>
 
 <?php
 $a='Рыба';
 $b='человек';
 
-echo $a . " сыта рыбою, а " . $b . " человеком";
+echo $a . " сыта рыбою, а " . $b . " человеком" . "\n";
 ?>
 
 <?php
@@ -40,7 +40,7 @@ if (is_bool($variable)) {
     $type = 'other';
 }
 
-echo "type is $type";
+echo "type is $type" . "\n";
 ?>
 
 <?php
@@ -66,5 +66,5 @@ switch (true) {
         $type = 'other';
 }
 
-echo "type is $type"
+echo "type is $type" . "\n";
 ?>
